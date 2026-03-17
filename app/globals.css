@@ -1,0 +1,12 @@
+/* Import the main stylesheet */
+@import url('/styles/style-prefix.css');
+
+/* Additional global styles for Next.js */
+html {
+  font-family: var(--font-poppins), "Poppins", sans-serif;
+}
+
+/* Ensure body fills the viewport */
+body {
+  min-height: 100vh;
+}
